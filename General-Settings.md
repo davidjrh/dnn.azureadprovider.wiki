@@ -21,4 +21,4 @@
 
 ***
 
-![General Settings Screenshot](https://raw.githubusercontent.com/alendv/dnn.azureadprovider/master/docs/images/DNNAzureADv4_settings_general.png)
+![General Settings Screenshot](https://raw.githubusercontent.com/davidjrh/dnn.azureadprovider/master/docs/images/DNNAzureADv4_settings_general.png)
